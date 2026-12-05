@@ -1,5 +1,9 @@
 # Portfolio – Kacper Książek
 
+<p align="center"><img src="media/finanse-zapowiedz.png" alt="Finanse: aplikacja desktopowa do finansów osobistych, w trakcie tworzenia" width="100%"></p>
+
+> **Wkrótce: Finanse.** Aplikacja desktopowa do finansów osobistych (Electron, JavaScript, Python), nad którą teraz pracuję. Konta, IKE i IKZE, inwestycje, wydatki i plan budżetu; dane zostają na komputerze użytkownika, bez chmury. Na zrzucie dane przykładowe.
+
 Student kognitywistyki (studia niestacjonarne) w **Polsko-Japońskiej Akademii Technik Komputerowych (PJATK)**.
 Tutaj zbieram projekty ze studiów i własne: technologię ubieralną, UX i badania użytkowników, aplikacje i gry edukacyjne, pracę z modelami AI, wizualizację danych i grafikę.
 
