@@ -29,3 +29,10 @@ graficzne/      projekty graficzne i animacje
 ```
 
 Przy projektach zespołowych podaję skład zespołu.
+
+## Licencja
+
+- **Kod moich projektów indywidualnych** jest na licencji [MIT](LICENSE).
+- **Grafiki, filmy, zdjęcia, prezentacje i PDF-y:** © Kacper Książek, wszelkie prawa zastrzeżone. Można je oglądać i linkować, ale nie wolno ich kopiować ani wykorzystywać bez mojej zgody.
+- **Projekty zespołowe** (Mankiet komfortu, Persony rodziców, Shannon Buster) są wspólną pracą zespołów. Licencja MIT ich nie obejmuje, a prawa należą do wszystkich współautorów.
+- **Materiały stron trzecich** mają własne licencje: czcionki w filmie są na licencji SIL OFL 1.1 ([zrodla/fonts](graficzne/film-umysl-w-pieciu-kolorach/zrodla/fonts/)), biblioteki three.js i uPlot na licencji MIT ([neurolab-pro/licencje](techniczne/neurolab-pro/licencje/)). Dane naukowe są opisane w README poszczególnych projektów.

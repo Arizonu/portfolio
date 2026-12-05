@@ -113,6 +113,8 @@ Założenia: prawdziwe dane zamiast ilustracji, modele z literatury z podanym ź
 
 Dane HCP: Human Connectome Project, WU-Minn Consortium (główni badacze: David Van Essen i Kamil Ugurbil; 1U54MH091657).
 
+Biblioteki: [three.js](https://threejs.org) 0.170 i [uPlot](https://github.com/leeoniya/uPlot) 1.6.31 są na licencji MIT i wchodzą w skład `app.js`. Ich teksty licencji są w folderze [licencje/](licencje/).
+
 ## Ograniczenia
 
 - Synapsa jest modelem geometrycznym o typowych wymiarach, a nie rekonstrukcją z mikroskopii elektronowej.
@@ -140,6 +142,7 @@ sh build.sh                 # wynik w zrodla/dist
 index.html, app.js, uplot.css   gotowa aplikacja (to otwiera GitHub Pages)
 data/                           dane: kora (base64), rekonstrukcja neuronu (SWC)
 zrzuty/                         zrzuty ekranu modułów
+licencje/                       licencje bibliotek three.js i uPlot
 zrodla/src/                     kod modułów (viewer, wykresy, modele, interfejs)
 zrodla/scripts/prep_cortex.py   przygotowanie danych kory
 ```
