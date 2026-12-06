@@ -5,6 +5,8 @@ Krótki film animowany w stylu akwareli, który przedstawia kognitywistykę na P
 **Typ:** projekt własny
 **Narzędzia:** JavaScript (Canvas 2D), Python (NumPy, SciPy: muzyka i dźwięki syntetyzowane w kodzie), ffmpeg, biblioteka [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) (styl Watercolor Brush), lektor: głosy neuronowe Microsoft przez Luvvoice
 
+> To mój prywatny projekt, a nie oficjalny materiał promocyjny PJATK. Nazwa uczelni pojawia się w filmie tylko jako informacja, gdzie studiuję; uczelnia nie zamawiała filmu ani go nie zatwierdzała.
+
 ![Plakat](plakat.jpg)
 
 ## Wersje

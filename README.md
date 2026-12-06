@@ -12,10 +12,8 @@ Tutaj zbieram projekty ze studiów i własne: technologię ubieralną, UX i bada
 | Projekt | Obszar | Narzędzia |
 |---|---|---|
 | [Mankiet komfortu – wearable na lęk społeczny](techniczne/wearable-lek-spoleczny/) ([symulacja](https://wokwi.com/projects/479156999615256577)) | psychofizjologia, biofeedback EDA, prototypowanie (zespół: Kacper, Kamil) | Arduino, Wokwi, C++ |
-| [Mapa kibiców Krakowa](techniczne/mapa-kibicow-krakowa/) ([na żywo](https://arizonu.github.io/portfolio/techniczne/mapa-kibicow-krakowa/)) | wizualizacja danych, web | HTML, CSS, SVG, JavaScript |
 | [Persony rodziców – kontrola rodzicielska](ux-i-badania/persony-rodzicow/) | UX research, persony (projekt zespołowy) | analiza raportu, Canva |
 | [Cyfrowe dziedzictwo](prezentacje/cyfrowe-dziedzictwo/) | prezentacja, wystąpienie | projekt slajdów |
-| [Color grading w Photoshopie](graficzne/photoshop-color-grading/) | grafika, obróbka zdjęć | Adobe Photoshop, ExtendScript |
 | [Umysł w pięciu kolorach – film o kognitywistyce](graficzne/film-umysl-w-pieciu-kolorach/) | animacja, motion design, dźwięk | JavaScript (Canvas), Python, ffmpeg |
 | [Piktogramy „Kafel-znacznik” – znaki z geometrii](graficzne/piktogramy-kafel-znacznik/) | grafika wektorowa, projektowanie znaków | Adobe Illustrator, ExtendScript |
 | [Asystent AI – persona z trybami i profile użytkownika](techniczne/asystent-ai-persona/) | prompt engineering, teoria umysłu | Python, Google Colab, API OpenAI |
@@ -33,6 +31,8 @@ graficzne/      projekty graficzne i animacje
 ```
 
 Przy projektach zespołowych podaję skład zespołu.
+
+To portfolio jest moją prywatną stroną. Nazwa PJATK oznacza tylko uczelnię, na której studiuję. Projekty nie są oficjalnymi materiałami PJATK, a uczelnia nie odpowiada za ich treść.
 
 ## Licencja
 
