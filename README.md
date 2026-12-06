@@ -19,7 +19,7 @@ Tutaj zbieram projekty ze studiów i własne: technologię ubieralną, UX i bada
 | [Asystent AI – persona z trybami i profile użytkownika](techniczne/asystent-ai-persona/) | prompt engineering, teoria umysłu | Python, Google Colab, API OpenAI |
 | [Zdrowa dziesiątka – teleturniej o zdrowiu dla seniorów](techniczne/zdrowa-dziesiatka/) ([zagraj](https://arizonu.github.io/portfolio/techniczne/zdrowa-dziesiatka/)) | gra edukacyjna, kształtowanie nawyków, dostępność | HTML, CSS, SVG, JavaScript, Web Audio API |
 | [Shannon Buster – jak przechytrzyć Maszynę Shannona](techniczne/shannon-buster/) ([aplikacja](https://arizonu.github.io/portfolio/techniczne/shannon-buster/)) | modelowanie zachowania, analiza sekwencji, prezentacja (zespół: Paweł, Kacper, Kamil) | HTML, CSS, JavaScript |
-| [NeuroLab Pro – pracownia neuronauki obliczeniowej](techniczne/neurolab-pro/) ([na żywo](https://arizonu.github.io/portfolio/techniczne/neurolab-pro/)) | neurobiologia, modelowanie biofizyczne, neuroobrazowanie, grafika 3D | JavaScript, three.js (WebGL), Python |
+| [NeuroLab Pro – pracownia neuronauki obliczeniowej](techniczne/neurolab-pro/) ([na żywo](https://arizonu.github.io/portfolio/techniczne/neurolab-pro/), [osobne repo](https://github.com/Arizonu/neurolab-pro)) | neurobiologia, modelowanie biofizyczne, neuroobrazowanie, grafika 3D | JavaScript, three.js (WebGL), Python |
 
 ## Struktura
 
